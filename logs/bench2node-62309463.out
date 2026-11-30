@@ -1,0 +1,35 @@
+===== 09:39:44 nodes=2 gpus/node=4 :: --strategy ddp --model 124m --micro_bs 16 --warmup 10 --iters 40
+model 124m: 123.7M params | strategy ddp | 8 GPUs on 2 node(s) | micro_bs 16
+{"model": "124m", "strategy": "ddp", "gpus": 8, "nodes": 2, "micro_bs": 16, "global_bs": 128, "block_size": 1024, "act_ckpt": 0, "params_M": 123.7, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.1303, "tokens_per_s": 1005906.0, "tokens_per_s_per_gpu": 125738.3, "tflops_per_gpu": 107.55, "mfu": 0.3447, "peak_mem_GiB": 18.0, "final_loss": 6.8348, "nccl_ms_per_step": 45.57, "nccl_share": 0.304}
+===== 09:40:30 nodes=2 gpus/node=4 :: --strategy ddp --model 774m --micro_bs 4 --warmup 5 --iters 20
+model 774m: 772.8M params | strategy ddp | 8 GPUs on 2 node(s) | micro_bs 4
+{"model": "774m", "strategy": "ddp", "gpus": 8, "nodes": 2, "micro_bs": 4, "global_bs": 32, "block_size": 1024, "act_ckpt": 0, "params_M": 772.8, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.2089, "tokens_per_s": 156880.8, "tokens_per_s_per_gpu": 19610.1, "tflops_per_gpu": 102.03, "mfu": 0.327, "peak_mem_GiB": 22.19, "final_loss": 7.6737, "nccl_ms_per_step": 121.11, "nccl_share": 0.5776}
+===== 09:41:03 nodes=2 gpus/node=4 :: --strategy fsdp --model 124m --micro_bs 16 --warmup 10 --iters 40
+model 124m: 123.7M params | strategy fsdp | 8 GPUs on 2 node(s) | micro_bs 16
+{"model": "124m", "strategy": "fsdp", "gpus": 8, "nodes": 2, "micro_bs": 16, "global_bs": 128, "block_size": 1024, "act_ckpt": 0, "params_M": 123.7, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.1176, "tokens_per_s": 1114834.5, "tokens_per_s_per_gpu": 139354.3, "tflops_per_gpu": 119.2, "mfu": 0.3821, "peak_mem_GiB": 15.59, "final_loss": 6.7914, "nccl_ms_per_step": 29.67, "nccl_share": 0.2488}
+===== 09:41:29 nodes=2 gpus/node=4 :: --strategy fsdp --model 774m --micro_bs 4 --warmup 5 --iters 20
+model 774m: 772.8M params | strategy fsdp | 8 GPUs on 2 node(s) | micro_bs 4
+{"model": "774m", "strategy": "fsdp", "gpus": 8, "nodes": 2, "micro_bs": 4, "global_bs": 32, "block_size": 1024, "act_ckpt": 0, "params_M": 772.8, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.1727, "tokens_per_s": 189734.2, "tokens_per_s_per_gpu": 23716.8, "tflops_per_gpu": 123.4, "mfu": 0.3955, "peak_mem_GiB": 9.65, "final_loss": 7.678, "nccl_ms_per_step": 125.56, "nccl_share": 0.7007}
+===== 09:42:02 nodes=2 gpus/node=4 :: --strategy hsdp --model 124m --micro_bs 16 --warmup 10 --iters 40
+model 124m: 123.7M params | strategy hsdp | 8 GPUs on 2 node(s) | micro_bs 16
+{"model": "124m", "strategy": "hsdp", "gpus": 8, "nodes": 2, "micro_bs": 16, "global_bs": 128, "block_size": 1024, "act_ckpt": 0, "params_M": 123.7, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.1181, "tokens_per_s": 1109673.4, "tokens_per_s_per_gpu": 138709.2, "tflops_per_gpu": 118.65, "mfu": 0.3803, "peak_mem_GiB": 15.76, "final_loss": 6.791, "nccl_ms_per_step": 33.77, "nccl_share": 0.2762}
+===== 09:42:26 nodes=2 gpus/node=4 :: --strategy hsdp --model 774m --micro_bs 4 --warmup 5 --iters 20
+model 774m: 772.8M params | strategy hsdp | 8 GPUs on 2 node(s) | micro_bs 4
+{"model": "774m", "strategy": "hsdp", "gpus": 8, "nodes": 2, "micro_bs": 4, "global_bs": 32, "block_size": 1024, "act_ckpt": 0, "params_M": 772.8, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.1734, "tokens_per_s": 189019.9, "tokens_per_s_per_gpu": 23627.5, "tflops_per_gpu": 122.93, "mfu": 0.394, "peak_mem_GiB": 10.69, "final_loss": 7.6768, "nccl_ms_per_step": 117.23, "nccl_share": 0.6386}
+===== 09:43:00 nodes=2 gpus/node=4 :: --strategy ddp --model 1558m --micro_bs 2 --warmup 5 --iters 20
+model 1558m: 1556.0M params | strategy ddp | 8 GPUs on 2 node(s) | micro_bs 2
+{"model": "1558m", "strategy": "ddp", "gpus": 8, "nodes": 2, "micro_bs": 2, "global_bs": 16, "block_size": 1024, "act_ckpt": 0, "params_M": 1556.0, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.305, "tokens_per_s": 53713.5, "tokens_per_s_per_gpu": 6714.2, "tflops_per_gpu": 69.02, "mfu": 0.2212, "peak_mem_GiB": 33.28, "final_loss": 7.5265, "nccl_ms_per_step": 203.5, "nccl_share": 0.6602}
+===== 09:43:40 nodes=2 gpus/node=4 :: --strategy fsdp --model 1558m --micro_bs 2 --warmup 5 --iters 20
+model 1558m: 1556.0M params | strategy fsdp | 8 GPUs on 2 node(s) | micro_bs 2
+{"model": "1558m", "strategy": "fsdp", "gpus": 8, "nodes": 2, "micro_bs": 2, "global_bs": 16, "block_size": 1024, "act_ckpt": 0, "params_M": 1556.0, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.2694, "tokens_per_s": 60810.8, "tokens_per_s_per_gpu": 7601.3, "tflops_per_gpu": 78.14, "mfu": 0.2505, "peak_mem_GiB": 8.58, "final_loss": 7.53, "nccl_ms_per_step": 204.2, "nccl_share": 0.7299}
+===== 09:44:26 nodes=2 gpus/node=4 :: --strategy hsdp --model 1558m --micro_bs 2 --warmup 5 --iters 20
+model 1558m: 1556.0M params | strategy hsdp | 8 GPUs on 2 node(s) | micro_bs 2
+{"model": "1558m", "strategy": "hsdp", "gpus": 8, "nodes": 2, "micro_bs": 2, "global_bs": 16, "block_size": 1024, "act_ckpt": 0, "params_M": 1556.0, "tag": "", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.2333, "tokens_per_s": 70235.0, "tokens_per_s_per_gpu": 8779.4, "tflops_per_gpu": 90.25, "mfu": 0.2893, "peak_mem_GiB": 10.8, "final_loss": 7.5298, "nccl_ms_per_step": 226.99, "nccl_share": 0.9665}
+===== 09:45:12 nodes=2 gpus/node=4 :: --strategy ddp --model 774m --micro_bs 12 --warmup 5 --iters 20 --tag bigbatch
+model 774m: 772.8M params | strategy ddp | 8 GPUs on 2 node(s) | micro_bs 12
+OUT OF MEMORY
+{"model": "774m", "strategy": "ddp", "gpus": 8, "nodes": 2, "micro_bs": 12, "global_bs": 96, "block_size": 1024, "act_ckpt": 0, "params_M": 772.8, "tag": "bigbatch", "host": "nid001680", "torch": "2.13.0+cu130", "status": "OOM"}
+===== 09:45:45 nodes=2 gpus/node=4 :: --strategy fsdp --model 774m --micro_bs 12 --warmup 5 --iters 20 --tag bigbatch
+model 774m: 772.8M params | strategy fsdp | 8 GPUs on 2 node(s) | micro_bs 12
+{"model": "774m", "strategy": "fsdp", "gpus": 8, "nodes": 2, "micro_bs": 12, "global_bs": 96, "block_size": 1024, "act_ckpt": 0, "params_M": 772.8, "tag": "bigbatch", "host": "nid001680", "torch": "2.13.0+cu130", "status": "ok", "step_time_s": 0.3856, "tokens_per_s": 254929.0, "tokens_per_s_per_gpu": 31866.1, "tflops_per_gpu": 165.8, "mfu": 0.5314, "peak_mem_GiB": 26.29, "final_loss": 7.6535, "nccl_ms_per_step": 125.59, "nccl_share": 0.3231}
+===== job done 09:46:28
